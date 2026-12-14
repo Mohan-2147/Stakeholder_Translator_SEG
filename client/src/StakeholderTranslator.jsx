@@ -38,6 +38,7 @@ function loadConfig() {
     execution: "standard",
     auth: "cli",
     apiKey: "",
+    backendUrl: DEFAULT_BACKEND_URL,
     webhookUrl: "",
   };
   try {
