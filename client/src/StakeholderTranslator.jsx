@@ -599,7 +599,7 @@ export default function StakeholderTranslator({ user, onSignOut }) {
       <header className="app__header">
         <div className="brand">
           <span className="brand__logo-frame">
-            <img className="brand__logo" src="/logo.png" alt="" width="44" height="44" />
+            <img className="brand__logo" src={`${import.meta.env.BASE_URL}logo.png`} alt="" width="44" height="44" />
           </span>
           <div>
             <h1 className="brand__title">Stakeholder Translator (QEA)</h1>
